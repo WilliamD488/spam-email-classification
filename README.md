@@ -126,8 +126,8 @@ model comparisons, and findings, see the full report below.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/WilliamD488/spam-email-class.git
-cd spam-email-class
+git clone https://github.com/WilliamD488/spam-email-classification.git
+cd spam-email-classification
 ```
 
 ### 2. Install Dependencies
