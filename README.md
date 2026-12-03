@@ -37,14 +37,13 @@ Before training the models, I explored the dataset to better understand its stru
 
 Visualizes the distribution of spam and legitimate emails in the dataset.
 
-<img width="1800" height="1200" alt="spam_distribution" src="https://github.com/user-attachments/assets/80f1eb2d-e0e5-4bf6-b265-d2650fc0205e" />
-
+![Spam Distribution](spam_distribution.png)
 
 ### Top 20 Most Frequent Words
 
 Displays the 20 most frequent words across the dataset based on their total word-frequency counts.
 
-<img width="3600" height="1800" alt="top20_words" src="https://github.com/user-attachments/assets/50c39b6a-bddc-4645-b661-e4630fb99397" />
+![Top 20 Words](top20_words.png)
 
 ## Machine Learning Models
 
@@ -97,20 +96,20 @@ The script also generates a `model_results.csv` file containing the accuracy com
 
 The Random Forest model's `feature_importances_` attribute was used to identify the 20 most important word-frequency features contributing to its predictions.
 
-<img width="3000" height="1800" alt="feature_importance" src="https://github.com/user-attachments/assets/d25c043c-fb4f-43a1-9634-041c4984275f" />
+![Feature Importance](feature_importance.png)
 
 ### Random Forest: Confusion Matrix
 
 The confusion matrix compares the Random Forest model's predictions against the actual labels, showing correctly and incorrectly classified spam and non-spam emails.
 
-<img width="1920" height="1440" alt="confusion_matrix" src="https://github.com/user-attachments/assets/ee7b86d2-dcba-4695-b217-8ab57957636a" />
+![Confusion Matrix](confusion_matrix.png)
 
 ## Project Report
 
-For a more detailed explanation of the project, methodology, 
+For a more detailed explanation of the project, methodology,
 model comparisons, and findings, see the full report below.
 
-[DANG_report2.pdf](https://github.com/user-attachments/files/35771778/DANG_report2.pdf)
+[View Project Report (PDF)](Spam_Classification_Report.pdf)
 
 
 ## Technologies Used
