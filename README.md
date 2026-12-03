@@ -67,7 +67,7 @@ The project follows a standard machine learning workflow:
 4. **Train-Test Split:** Divided the dataset into 80% training data and 20% testing data using stratified sampling and a random state of 42.
 5. **Model Training:** Trained five classification algorithms using Scikit-learn.
 6. **Model Evaluation:** Compared performance using accuracy, precision, recall, and F1-score.
-7. **Cross-Validation:** Applied 5-fold cross-validation to evaluate Random Forest performance.
+7. **Cross-Validation:** Applied Stratified 5-Fold Cross-Validation to evaluate Random Forest performance across five different data splits.
 8. **Visualization:** Generated data distribution charts, feature importance plots, and confusion matrices to analyze results.
 
 ## Model Evaluation
