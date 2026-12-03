@@ -176,8 +176,6 @@ spam-email-classification/
 
 **Note:** The original `emails.csv` dataset is not included in the repository. Download it from the Kaggle dataset linked above and place it in the project directory before running the script.
 
-**Note:** `emails.csv` is downloaded separately from Kaggle and is not included in the repository.
-
 ## Key Takeaways
 
 Through this project, I gained practical experience with:
