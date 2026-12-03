@@ -160,12 +160,12 @@ The script will:
 ## Project Structure
 
 ```text
-spam-email-class/
+spam-email-classification/
 │
-├── spam_classifier.py          # Main Python script
+├── spam_classifier.py           # Main Python script
 ├── README.md                    # Project documentation
 ├── .gitignore                   # Files excluded from Git
-├── Spam_Classification_Report.pdf  # Detailed project report
+├── Dang_report2.pdf             # Detailed project report
 │
 ├── spam_distribution.png        # Spam vs. non-spam distribution
 ├── top20_words.png              # Top 20 most frequent words
