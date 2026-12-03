@@ -1,0 +1,6 @@
+Model,Accuracy
+Logistic Regression,0.9826086956521739
+Random Forest,0.9642512077294686
+Multinomial Naive Bayes,0.9420289855072463
+Decision Tree,0.9188405797101449
+Support Vector Machine,0.81256038647343
