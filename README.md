@@ -160,18 +160,15 @@ The script will:
 
 ```text
 spam-email-classification/
-│
-├── spam_classifier.py           # Main Python script
-├── README.md                    # Project documentation
-├── .gitignore                   # Files excluded from Git
-├── Dang_report2.pdf             # Detailed project report
-│
-├── spam_distribution.png        # Spam vs. non-spam distribution
-├── top20_words.png              # Top 20 most frequent words
-├── feature_importance.png       # Random Forest feature importance
-├── confusion_matrix.png         # Random Forest confusion matrix
-│
-└── model_results.csv            # Model comparison results
+├── .gitignore
+├── DANG_report2.pdf
+├── README.md
+├── confusion_matrix.png
+├── feature_importance.png
+├── model_results.csv
+├── spam_classifier.py
+├── spam_distribution.png
+└── top20_words.png
 ```
 
 **Note:** The original `emails.csv` dataset is not included in the repository. Download it from the Kaggle dataset linked above and place it in the project directory before running the script.
