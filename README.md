@@ -105,6 +105,14 @@ The confusion matrix compares the Random Forest model's predictions against the 
 
 <img width="1920" height="1440" alt="confusion_matrix" src="https://github.com/user-attachments/assets/ee7b86d2-dcba-4695-b217-8ab57957636a" />
 
+## Project Report
+
+For a more detailed explanation of the project, methodology, 
+model comparisons, and findings, see the full report below.
+
+[DANG_report2.pdf](https://github.com/user-attachments/files/35771778/DANG_report2.pdf)
+
+
 ## Technologies Used
 
 - **Python** — Primary programming language
@@ -154,17 +162,20 @@ The script will:
 ```text
 spam-email-class/
 │
-├── spam_classifier.py
-├── README.md
-├── .gitignore
+├── spam_classifier.py          # Main Python script
+├── README.md                    # Project documentation
+├── .gitignore                   # Files excluded from Git
+├── Spam_Classification_Report.pdf  # Detailed project report
 │
-├── spam_distribution.png
-├── top20_words.png
-├── feature_importance.png
-├── confusion_matrix.png
+├── spam_distribution.png        # Spam vs. non-spam distribution
+├── top20_words.png              # Top 20 most frequent words
+├── feature_importance.png       # Random Forest feature importance
+├── confusion_matrix.png         # Random Forest confusion matrix
 │
-└── model_results.csv
+└── model_results.csv            # Model comparison results
 ```
+
+**Note:** The original `emails.csv` dataset is not included in the repository. Download it from the Kaggle dataset linked above and place it in the project directory before running the script.
 
 **Note:** `emails.csv` is downloaded separately from Kaggle and is not included in the repository.
 
